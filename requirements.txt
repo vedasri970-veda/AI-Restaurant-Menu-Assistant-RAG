@@ -1,0 +1,12 @@
+numpy
+torch
+sentence-transformers
+pypdf
+faiss-cpu
+transformers
+accelerate
+bitsandbytes
+gradio
+pyngrok
+langchain-text-splitters
+flask
