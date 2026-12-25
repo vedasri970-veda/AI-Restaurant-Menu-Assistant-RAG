@@ -1,4 +1,3 @@
-# AI-Restaurant-Menu-Assistant-RAG
 # 🍽️ AI Restaurant Menu Assistant – RAG
 
 An AI-powered restaurant menu assistant that answers customer questions using information retrieved from a restaurant menu PDF.
